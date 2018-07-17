@@ -1,10 +1,10 @@
-How do I register?
+### How do I register?
 Click register in the main menu and follow the instructions.
 
-What is my patient ID?
+### What is my patient ID?
 This will be assigned to you by the investigator.
 
-I’ve forgotten my patient ID! Help??
+### I’ve forgotten my patient ID! Help??
 You can recover your information by clicking ‘forgot information’ on either the login or register pages. You will need access to your email address.
 
 I’ve forgotten my email! Help??
