@@ -7,24 +7,24 @@ This will be assigned to you by the investigator.
 ### I’ve forgotten my patient ID! Help??
 You can recover your information by clicking ‘forgot information’ on either the login or register pages. You will need access to your email address.
 
-I’ve forgotten my email! Help??
+### I’ve forgotten my email! Help??
 Contact us, and we will re-register you again with a new email. 
 
-I need to verify my IP address, what does that mean?
+### I need to verify my IP address, what does that mean?
 It registers your WiFi hotspot, so other people in different locations cannot break into your account. Every time you attempt to log in using a new location, the app will ask you to verify your IP address.
 
-How do I verify my IP address?
+### How do I verify my IP address?
 The app will send an automated email to your registered email address. Please click the link to confirm your IP address.
 
-I am using my phone’s 4G/Data. Do I have to verify my IP address every time I connect?
+### I am using my phone’s 4G/Data. Do I have to verify my IP address every time I connect?
 Unfortunately yes. We advise you to stick to your usual WiFi hotspot at home to avoid this.
 
-I am getting an error in the automated email link. Help?!
+### I am getting an error in the automated email link. Help?!
 Try to not request for a link too many times. You may be clicking the expired link, as a new request could be voiding the previous links. Try to wait 5 mins, and click the latest link. Sometimes using public WiFi hotspots (such as ones in cafes) will prevent you from getting new emails. In this case, disconnect from the public wifi, and use your phone’s 4G data connection by turning off WiFi in your phone’s settings. Then let your phone download new emails. Be sure to check your spam folders too! If it still does not work, please contact us as soon as you can.
 
-I am not getting the automated email link. Help?!
+### I am not getting the automated email link. Help?!
 See above.
 
-How do I know what data is being stored?
+### How do I know what data is being stored?
 
-How do I find out more information about the study?
+### How do I find out more information about the study?
