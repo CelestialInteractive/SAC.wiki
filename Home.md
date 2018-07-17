@@ -17,4 +17,4 @@ something.
 something.
 
 # FAQ
-something.
+Please visit the [FAQ](https://github.com/CelestialInteractive/SAC/wiki/FAQ) section.
