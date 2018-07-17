@@ -10,5 +10,11 @@ something.
 # Getting Started
 something.
 
+# My Sleep Diary
+something.
+
+# My Pain Diary
+something.
+
 # FAQ
 something.
