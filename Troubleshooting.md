@@ -26,5 +26,7 @@ Try to not request for a link too many times. You may be clicking the expired li
 See above.
 
 ### How do I know what data is being stored?
+After each section, you will be presented with a list of all the data which will be stored on the database.
 
 ### How do I find out more information about the study?
+You can find out more about the study in the information sections once you have logged in.
