@@ -25,6 +25,9 @@ Try to not request for a link too many times. You may be clicking the expired li
 ### I am not getting the automated email link. Help?!
 See above.
 
+### I am not able to proceed onto the next page!
+Ensure that all fields are completed as the app will disable the 'Next' button if fields are left blank in some cases. In other cases, a 'Do Not Wish To Answer' option will be provided, should you wish to opt out of answering the question.
+
 ### How do I know what data is being stored?
 After each section, you will be presented with a list of all the data which will be stored on the database.
 
