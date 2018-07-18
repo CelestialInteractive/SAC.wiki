@@ -4,10 +4,10 @@ Click register in the main menu and follow the instructions.
 ### What is my patient ID?
 This will be assigned to you by the investigator.
 
-### I’ve forgotten my patient ID! Help??
+### I’ve forgotten my patient ID
 You can recover your information by clicking ‘forgot information’ on either the login or register pages. You will need access to your email address.
 
-### I’ve forgotten my email! Help??
+### I’ve forgotten my email
 Contact us, and we will re-register you again with a new email. 
 
 ### I need to verify my IP address, what does that mean?
@@ -19,13 +19,13 @@ The app will send an automated email to your registered email address. Please cl
 ### I am using my phone’s 4G/Data. Do I have to verify my IP address every time I connect?
 Unfortunately yes. We advise you to stick to your usual WiFi hotspot at home to avoid this.
 
-### I am getting an error in the automated email link. Help?!
+### I am getting an error in the automated email link
 Try to not request for a link too many times. You may be clicking the expired link, as a new request could be voiding the previous links. Try to wait 5 mins, and click the latest link. Sometimes using public WiFi hotspots (such as ones in cafes) will prevent you from getting new emails. In this case, disconnect from the public wifi, and use your phone’s 4G data connection by turning off WiFi in your phone’s settings. Then let your phone download new emails. Be sure to check your spam folders too! If it still does not work, please contact us as soon as you can.
 
-### I am not getting the automated email link. Help?!
+### I am not getting the automated email link
 See above.
 
-### I am not able to proceed onto the next page!
+### I am not able to proceed onto the next page
 Ensure that all fields are completed as the app will disable the 'Next' button if fields are left blank in some cases. In other cases, a 'Do Not Wish To Answer' option will be provided, should you wish to opt out of answering the question.
 
 ### How do I know what data is being stored?
