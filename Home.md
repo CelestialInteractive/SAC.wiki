@@ -17,5 +17,5 @@ Morning and evening diaries should be completed once a day. A notification will 
 # My Pain Diary
 Pain diary is an optional step and could be completed once a day if necessary.
 
-# FAQ
-Please visit the [FAQ](https://github.com/CelestialInteractive/SAC/wiki/FAQ) section.
+# FAQ/Troubleshooting
+Please visit the [Troubleshooting](https://github.com/CelestialInteractive/SAC/wiki/FAQ) section.
