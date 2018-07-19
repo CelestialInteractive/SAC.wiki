@@ -1,4 +1,4 @@
-Welcome to the SAC wiki!
+Welcome to the SAC wiki! Please follow our [code of conduct](https://github.com/CelestialInteractive/SAC/blob/master/CODE_OF_CONDUCT.md) if you wish to contribute.
 
 
 # Downloading SAC (Android)
