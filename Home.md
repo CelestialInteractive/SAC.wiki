@@ -1,18 +1,18 @@
 Welcome to the SAC wiki! Please follow our [contributor covenant code of conduct](https://github.com/CelestialInteractive/SAC/blob/master/CODE_OF_CONDUCT.md) if you wish to contribute.
 
 
-# Downloading SAC (Android)
+# Downloading SAC for Android
 If you are using an Android, you will need to download and install the .apk file from the link. The investigator will give you a unique password in order to access the file.
 
 
-# Installing SAC (iOS)
+# Installing SAC for iOS
 If you are using an iPhone, there are two ways to download and install SAC into your device. 
 
 1. **Supervised:** You will need to connect your device into the investigator's MacBook in order to download the app directly from the lab's computer. Please ask Melanie Koelbel for more information regarding this.
 
 Or...
 
-2. **Remote:** Download [TestFlight](https://itunes.apple.com/gb/app/testflight/id899247664?mt=8) from the App Store, send us your Apple ID email and we will invite you to download SAC. If you're having issues with TestFlight, we recommend that you install the app with us in person. You can also consult [Apple's discussion forum](https://forums.developer.apple.com/community/distribution/testflight).
+2. **Remote:** Download [TestFlight](https://itunes.apple.com/gb/app/testflight/id899247664?mt=8) from the App Store, send us your Apple ID email and we will invite you to download SAC for iOS. If you're having issues with TestFlight, we recommend that you install the app with us in person. You can also consult [Apple's discussion forum](https://forums.developer.apple.com/community/distribution/testflight).
 
 # Getting Started
 After downloading and installing SAC for your preferred platform, you will be invited to register as a patient. The investigator will assist you in this process. After registering, you will need to verify your email. Please log into your email and locate the automated SAC email and click on the verification link. Once this is complete, you may now proceed in completing the demographics and preliminary questions. You will only be asked to complete these questions once.
