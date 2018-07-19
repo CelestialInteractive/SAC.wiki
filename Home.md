@@ -17,10 +17,10 @@ Or...
 # Getting Started
 After downloading and installing SAC for your preferred platform, you will be invited to register as a patient. The investigator will assist you in this process. After registering, you will need to verify your email. Please log into your email and locate the automated SAC email and click on the verification link. Once this is complete, you may now proceed in completing the demographics and preliminary questions. You will only be asked to complete these questions once.
 
-# My Sleep Diary
+# [My Sleep Diary](https://github.com/CelestialInteractive/SAC/wiki/MySleepDiary)
 Morning and evening diaries should be completed once a day. A notification will be sent 24hrs after you complete the diary in order to remind you.
 
-# My Pain Diary
+# [My Pain Diary](https://github.com/CelestialInteractive/SAC/wiki/MyPainDiary)
 Pain diary is an optional step and could be completed once a day if necessary.
 
 # FAQ/Troubleshooting
