@@ -10,6 +10,9 @@ You can recover your information by clicking ‘forgot information’ on either 
 ### I’ve forgotten my email
 Contact us, and we will re-register you again with a new email. 
 
+### I no longer have access to my email
+Contact us as soon as possible with your new email, and we will re-assign your account with the new email address. 
+
 ### I need to verify my IP address, what does that mean?
 It registers your WiFi hotspot, so other people in different locations cannot break into your account. Every time you attempt to log in using a new location, the app will ask you to verify your IP address.
 
