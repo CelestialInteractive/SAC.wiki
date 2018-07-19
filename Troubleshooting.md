@@ -8,7 +8,7 @@ Please click login in the main menu and follow the instructions.
 This will be assigned to you by the investigator.
 
 ### I’ve forgotten my patient ID
-You can recover your information by clicking ‘forgot information’ on either the login or register pages. You will need access to your email address.
+You can recover your information by clicking ‘forgot information’ on either the login or register pages. You will need access to your email address. We can manually send you your patient ID if you absolutely cannot retrieve your email.
 
 ### I’ve forgotten my email
 Contact us, and we will re-register you again with a new email. 
