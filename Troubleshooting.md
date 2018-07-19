@@ -1,5 +1,8 @@
 ### How do I register?
-Click register in the main menu and follow the instructions.
+Please click register in the main menu and follow the instructions.
+
+### How do I log in?
+Please click login in the main menu and follow the instructions.
 
 ### What is my patient ID?
 This will be assigned to you by the investigator.
