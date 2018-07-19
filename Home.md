@@ -1,11 +1,11 @@
 Welcome to the SAC wiki! Please follow our [contributor covenant code of conduct](https://github.com/CelestialInteractive/SAC/blob/master/CODE_OF_CONDUCT.md) if you wish to contribute.
 
 
-# Downloading SAC for Android
+# SAC for Android
 If you are using an Android, you will need to download and install the .apk file from the link. The investigator will give you a unique password in order to access the file.
 
 
-# Installing SAC for iOS
+# SAC for iOS
 If you are using an iPhone, there are two ways to download and install SAC into your device. 
 
 1. **Supervised:** You will need to connect your device into the investigator's MacBook in order to download the app directly from the lab's computer. Please ask Melanie Koelbel for more information regarding this.
