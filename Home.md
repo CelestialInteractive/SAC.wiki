@@ -12,7 +12,7 @@ If you are using an iPhone, there are two ways to download and install SAC into 
 
 Or...
 
-2. **Remote:** Download [TestFlight](https://itunes.apple.com/gb/app/testflight/id899247664?mt=8), send us your Apple ID email and we will invite you to download SAC. If you're having issues with TestFlight, we recommend that you install the app with us in person. You can also consult [Apple's discussion forum](https://forums.developer.apple.com/community/distribution/testflight).
+2. **Remote:** Download [TestFlight](https://itunes.apple.com/gb/app/testflight/id899247664?mt=8) from the App Store, send us your Apple ID email and we will invite you to download SAC. If you're having issues with TestFlight, we recommend that you install the app with us in person. You can also consult [Apple's discussion forum](https://forums.developer.apple.com/community/distribution/testflight).
 
 # Getting Started
 After downloading and installing SAC for your preferred platform, you will be invited to register as a patient. The investigator will assist you in this process. After registering, you will need to verify your email. Please log into your email and locate the automated SAC email and click on the verification link. Once this is complete, you may now proceed in completing the demographics and preliminary questions. You will only be asked to complete these questions once.
