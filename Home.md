@@ -31,6 +31,8 @@ Please visit the [Troubleshooting](https://github.com/CelestialInteractive/SAC/w
 
 # Contact
 
-Lead investigator: Melanie Koelbel (melanie.koelbel.15@ucl.ac.uk)
-Supervisor: Fenella Kirkham (fenella.kirkham@ucl.ac.uk)
-Lead software developer: Alexander Laurence (a.laurence@celestial.tokyo)
+**Lead investigator:** Melanie Koelbel (melanie.koelbel.15@ucl.ac.uk)
+
+**Supervisor:** Fenella Kirkham (fenella.kirkham@ucl.ac.uk)
+
+**Lead software developer:** Alexander Laurence (a.laurence@celestial.tokyo)
