@@ -14,8 +14,11 @@ Or...
 
 2. **At Home:** Download [TestFlight](https://itunes.apple.com/gb/app/testflight/id899247664?mt=8) from the App Store, send us your Apple ID email and we will invite you to download SAC for iOS. If you're having issues with TestFlight, we recommend that you install the app with us in person. You can also consult [Apple's discussion forum](https://forums.developer.apple.com/community/distribution/testflight).
 
-# [Getting Started](https://github.com/CelestialInteractive/SAC/wiki/Preliminary-Questions)
-After downloading and installing SAC for your preferred platform, you will be invited to register as a patient. The investigator will assist you in this process. After registering, you will need to verify your email. Please log into your email and locate the automated SAC email and click on the verification link. Once this is complete, you may now proceed in completing the demographics and preliminary questions. You will only be asked to complete these questions once.
+# Getting Started
+After downloading and installing SAC for your preferred platform, you will be invited to register as a patient. The investigator will assist you in this process. After registering, you will need to verify your email. Please log into your email and locate the automated SAC email and click on the verification link. 
+
+# [Preliminary Questions](https://github.com/CelestialInteractive/SAC/wiki/Preliminary-Questions)
+Once registration is complete and you have logged in, you may now proceed in completing the demographics and preliminary questions. You will only be asked to complete these questions once.
 
 Please visit the [Preliminary Questions](https://github.com/CelestialInteractive/SAC/wiki/Preliminary-Questions) section.
 
