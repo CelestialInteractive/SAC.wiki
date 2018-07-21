@@ -16,6 +16,9 @@ Contact us, and we will re-register you again with a new email.
 ### I no longer have access to my email
 Contact us as soon as possible with your new email, and we will re-assign your account with the new email address. 
 
+### How can I contact you?
+You can use the contact function in the app, or email either Melanie (melanie.koelbel.15@ucl.ac.uk), or Alexander (a.laurence@celestial.tokyo). 
+
 ### I need to verify my IP address, what does that mean?
 It registers your WiFi hotspot, so other people in different locations cannot break into your account. Every time you attempt to log in using a new location, the app will ask you to verify your IP address.
 
