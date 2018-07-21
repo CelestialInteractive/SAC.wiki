@@ -39,3 +39,6 @@ After each section, you will be presented with a list of all the data which will
 
 ### How do I find out more information about the study?
 You can find out more about the study in the information sections once you have logged in.
+
+### Can I see the source code?
+Not fully due to certain licensing rights in the app. However, you can view my code [snippets](https://gist.github.com/alexlaurence).
