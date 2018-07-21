@@ -1,7 +1,7 @@
 Welcome to the SAC wiki! Please follow our [contributor covenant code of conduct](https://github.com/CelestialInteractive/SAC/blob/master/CODE_OF_CONDUCT.md) if you wish to contribute.
 
 # Installation
-![](https://raw.githubusercontent.com/CelestialInteractive/SAC/master/Logo_4.png)
+![](https://raw.githubusercontent.com/CelestialInteractive/SAC/master/Logo_4.png | width=100)
 ## SAC for Android
 If you are using an Android, you will need to download and install the .apk file from the link. The investigator will give you a unique password in order to access the file.
 
