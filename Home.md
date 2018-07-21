@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/CelestialInteractive/SAC/master/Logo_4.png" data-canonical-src="https://raw.githubusercontent.com/CelestialInteractive/SAC/master/Logo_4.png" width="200" height="200" />
-
 Welcome to the SAC wiki! Please follow our [contributor covenant code of conduct](https://github.com/CelestialInteractive/SAC/blob/master/CODE_OF_CONDUCT.md) if you wish to contribute.
+
+<img src="https://raw.githubusercontent.com/CelestialInteractive/SAC/master/Logo_4.png" data-canonical-src="https://raw.githubusercontent.com/CelestialInteractive/SAC/master/Logo_4.png" width="200" height="200" />
 
 # Installation
 ## SAC for Android
