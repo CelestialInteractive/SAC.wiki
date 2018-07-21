@@ -20,8 +20,6 @@ After downloading and installing SAC for your preferred platform, you will be in
 # [Preliminary Questions](https://github.com/CelestialInteractive/SAC/wiki/Preliminary-Questions)
 Once registration is complete and you have logged in, you may now proceed in completing the demographics and preliminary questions. You will only be asked to complete these questions once.
 
-Please visit the [Preliminary Questions](https://github.com/CelestialInteractive/SAC/wiki/Preliminary-Questions) section.
-
 # [My Sleep Diary](https://github.com/CelestialInteractive/SAC/wiki/MySleepDiary)
 Morning and evening diaries should be completed once a day. A notification will be sent 24hrs after you complete the diary in order to remind you.
 
