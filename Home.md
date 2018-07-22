@@ -8,6 +8,8 @@ Welcome to the SAC wiki! Please follow our [contributor covenant code of conduct
 ## SAC for Android
 If you are using an Android, you will need to download and install the .apk file from the link. The investigator will give you a unique password in order to access the file.
 
+Please view the [releases](https://github.com/CelestialInteractive/SAC/releases) page for the latest build.
+
 
 ## SAC for iOS
 If you are using an iPhone, there are two ways to download and install SAC into your device. 
