@@ -1,5 +1,5 @@
 ### iOS
-Please visit Lab for supervised install
+Please visit Lab for supervised install.
 
 ### Android
-Download
+[Download](https://github.com/CelestialInteractive/SAC/releases)
