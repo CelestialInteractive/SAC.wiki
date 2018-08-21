@@ -1,3 +1,6 @@
+### How do I download the app?
+Through our investigators. Please contact us if you accidentally deleted the app.
+
 ### How do I register?
 Please click register in the main menu and follow the instructions.
 
