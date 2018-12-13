@@ -47,4 +47,4 @@ After each section, you will be presented with a list of all the data which will
 You can find out more about the study in the information sections once you have logged in.
 
 ### Can I see the source code?
-Not fully due to certain licensing rights in the app. However, you can freely view and/or make use of Alexander's code [snippets](https://gist.github.com/alexlaurence) for SAC.
+Not fully due to certain licensing rights in the app. However, you can freely view and/or make use of Alexander's code [snippets](https://gist.github.com/alexlaurence/bad7c2d8061d9a881035429377960c2f) for SAC.
