@@ -28,9 +28,9 @@ Question 5: Head of household: Highest level of education? (Primary School=1,...
 
 Question 6: Primary Caregiver Marital Status (Single=1,...,Do not wish to answer=8)
 
-Question 7: (Mother): Profession of parents (Mother: _____)
+Question 7 (Mother): Profession of parents (Mother: _____)
 
-Question 7: (Father): Profession of parents (Father: _____)
+Question 7 (Father): Profession of parents (Father: _____)
 
 ***
 _skipped questions_
@@ -40,6 +40,18 @@ Question 10 (<16): Please enter the number of people living in the household (un
 
 Question 10 (18+): Please enter the number of people living in the household (over 18: ____)
 
-Question 11: Past medical history? (yes=1,no=0)
+Question 11a: Past medical history? (yes=1,no=0)
 
-Question 12: Please specify your medical history (Answer: ____)
+Question 11b: Please specify your medical history (Answer: ____)
+
+Question 12a: Any past blood transfusions? (yes=1, no=0)
+
+Question 12b: Please specify your blood transfusions (Answer:____)
+
+Question 13: How often are pain crises? (≥1 per week=1,...Once=7)
+
+Question 14: How often do you take medication? (Answer:____)
+
+Question 15: How often are hospitalisations for pain? (Never=1,...Always=3)
+
+Question 16: 
