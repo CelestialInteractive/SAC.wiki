@@ -12,7 +12,9 @@ Question 1: Please Tell Us Your Gender (Male/Female/Prefer not to answer)
 
 Question 2: Are You Fluent In English? (Yes/No)
 
+***
 ~Question 2b: (if 'No' was selected): What Language Are You Fluent In? (____)~
+***
 
 Question 3a: Is English Your First Language (Yes/No)?
 
