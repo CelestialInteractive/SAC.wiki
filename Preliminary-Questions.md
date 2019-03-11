@@ -7,6 +7,9 @@
 ## Nighttime Questions
 
 ## Demographics
+
+***
+
 Question 1: Please Tell Us Your Gender (Male/Female/Prefer not to answer)
 
 Question 2: Are You Fluent In English? (Yes/No)
