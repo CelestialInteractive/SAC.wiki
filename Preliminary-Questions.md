@@ -8,8 +8,6 @@
 
 ## Demographics
 
-***
-
 Question 1: Please Tell Us Your Gender (Male/Female/Prefer not to answer)
 
 Question 2: Are You Fluent In English? (Yes/No)
@@ -32,7 +30,9 @@ Question 7: (Mother): Profession of parents (Mother: _____)
 
 Question 7: (Father): Profession of parents (Father: _____)
 
+***
 _skipped questions_
+***
 
 Question 10 (<16): Please enter the number of people living in the household (under 16: ____)
 
