@@ -22,11 +22,19 @@ Question 7: Please select your usual sleeping position (1,2,3,4)
 
 Question 8: Do you have a regular bedtime routine? (Yes, No)
 
-## Daytime Questions
-
-Question 1: During the past month, which of the following symptoms or problems have you had for: Snoring? (Never=,...,Don't know=)
-
 ## Nighttime Questions
+
+Question 1: During the past month, which of the following symptoms or problems have you had for: Snoring? (Never=1,...,Don't know=6)
+
+... 
+
+Question 21: If snoring or heavy breathing is present, how noisy have you usually been in the past month? (Does not apply=1,...,Not sure=6)
+
+***
+_skipped question_
+***
+
+## Daytime Questions
 
 ## Demographics
 
