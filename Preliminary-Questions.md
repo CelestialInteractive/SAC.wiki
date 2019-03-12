@@ -40,7 +40,7 @@ Question 1: During the past month, which of the following symptoms or problems h
 
 ...
 
-Question 10: (Never=1,...,Don't know=6)
+Question 11: During the past month, which of the following symptoms or problems have you had for: Nap after Work/School? (Never=1,...,Don't know=6)
 
 ## Demographics
 
