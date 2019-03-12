@@ -2,13 +2,13 @@
 
 ## Preliminary
 
-Question 1: Do you sleep on your own? (yes=,no=)
+Question 1: Do you sleep on your own? (yes=1,no=2)
 
 ***
 _skipped question_
 ***
 
-Question 3a: Where do you sleep? (Bed=,Other=)
+Question 3a: Where do you sleep? (Bed=1,Other=go to question 3b)
 
 Question 3b: (if other was selected) Okay please specify (Answer: ____)
 
@@ -16,11 +16,11 @@ Question 3b: (if other was selected) Okay please specify (Answer: ____)
 _skipped questions_
 ***
 
-Question 6: How do you define your sleep environment? (Quiet=,Noisy=,Uncomfortable=)
+Question 6: How do you define your sleep environment? (Quiet=1,Noisy=2,Uncomfortable=3)
 
-Question 7: Please select your usual sleeping position (1,2,3,4)
+Question 7: Please select your usual sleeping position (Supine=1,Prone=2,Left=3,Right=4)
 
-Question 8: Do you have a regular bedtime routine? (Yes, No)
+Question 8: Do you have a regular bedtime routine? (Yes=1, No=2)
 
 ## Nighttime Questions
 
@@ -44,7 +44,7 @@ Question 11: During the past month, which of the following symptoms or problems 
 
 ## Demographics
 
-Question 1: Please Tell Us Your Gender (Male/Female/Prefer not to answer)
+Question 1: Please Tell Us Your Gender (Male=0/Female=1/Prefer not to answer)
 
 Question 2: Are You Fluent In English? (Yes/No)
 
