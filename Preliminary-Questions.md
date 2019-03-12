@@ -2,7 +2,29 @@
 
 ## Preliminary
 
+Question 1: Do you sleep on your own? (yes=,no=)
+
+***
+_skipped question_
+***
+
+Question 3a: Where do you sleep? (Bed=,Other=)
+
+Question 3b: (if other was selected) Okay please specify (Answer: ____)
+
+***
+_skipped questions_
+***
+
+Question 6: How do you define your sleep environment? (Quiet=,Noisy=,Uncomfortable=)
+
+Question 7: Please select your usual sleeping position (1,2,3,4)
+
+Question 8: Do you have a regular bedtime routine? (Yes, No)
+
 ## Daytime Questions
+
+Question 1: During the past month, which of the following symptoms or problems have you had for: Snoring? (Never=,...,Don't know=)
 
 ## Nighttime Questions
 
@@ -54,4 +76,48 @@ Question 14: How often do you take medication? (Answer:____)
 
 Question 15: How often are hospitalisations for pain? (Never=1,...Always=3)
 
-Question 16: 
+Question 16: How many school/work absences per month for illness or pain? (Answer: ____)
+
+Question 17 (Left): Edinburgh Handedness Inventory Writing (Left Hand: _____)
+
+Question 17 (Right): Edinburgh Handedness Inventory Writing (Right Hand: _____)
+
+Question 18 (Left): Edinburgh Handedness Inventory Drawing (Left Hand: _____)
+
+Question 18 (Right): Edinburgh Handedness Inventory Drawing (Right Hand: _____)
+
+Question 19 (Left): Edinburgh Handedness Inventory Throwing (Left Hand: _____)
+
+Question 19 (Right): Edinburgh Handedness Inventory Throwing (Right Hand: _____)
+
+Question 20 (Left): Edinburgh Handedness Inventory Scissors (Left Hand: _____)
+
+Question 20 (Right): Edinburgh Handedness Inventory Scissors (Right Hand: _____)
+
+Question 21 (Left): Edinburgh Handedness Inventory Toothbrush (Left Hand: _____)
+
+Question 21 (Right): Edinburgh Handedness Inventory Toothbrush (Right Hand: _____)
+
+Question 22 (Left): Edinburgh Handedness Inventory Knife (without fork) (Left Hand: _____)
+
+Question 22 (Right): Edinburgh Handedness Inventory Knife (without fork) (Right Hand: _____)
+
+Question 23 (Left): Edinburgh Handedness Inventory Spoon (Left Hand: _____)
+
+Question 23 (Right): Edinburgh Handedness Inventory Spoon (Right Hand: _____)
+
+Question 24 (Left): Edinburgh Handedness Inventory Broom (upper hand) (Left Hand: _____)
+
+Question 24 (Right): Edinburgh Handedness Inventory Broom (upper hand) (Right Hand: _____)
+
+Question 25 (Left): Edinburgh Handedness Inventory Striking match (Left Hand: _____)
+
+Question 25 (Right): Edinburgh Handedness Inventory Striking match (Right Hand: _____)
+
+Question 26 (Left): Edinburgh Handedness Inventory Opening box (lid) (Left Hand: _____)
+
+Question 26 (Right): Edinburgh Handedness Inventory Opening box (lid) (Right Hand: _____)
+
+Question 27 (Left): Edinburgh Handedness Inventory Drawing (Left Hand: _____)
+
+Question 27 (Right): Edinburgh Handedness Inventory Drawing (Right Hand: _____)
