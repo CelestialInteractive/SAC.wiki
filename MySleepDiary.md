@@ -10,7 +10,7 @@ Question 3: What did you do in the hour before going to bed? (Reading=1,Internet
 
 Question 4: What time did you go to bed? (Answer: ____)
 
-_Question 5: When you got into bed, what did you do to try to sleep? (Reading=1,Internet=2,TV=3,Listening to music=4,Other=9,I prefer not to say=10)
+_Question 5: When you got into bed, what did you do to try to sleep? (Reading=1,Internet=2,TV=3,Listening to music=4,Other=5,I prefer not to say=7)
 
 Question 6: How long did it take for you to fall asleep? (Answer:___)
 
