@@ -14,9 +14,9 @@ Question 5:
 
 Question 6:
 
-**
+***
 _skipped question_
-**
+***
 
 Question 8:
 
