@@ -36,6 +36,12 @@ _skipped question_
 
 ## Daytime Questions
 
+Question 1: During the past month, which of the following symptoms or problems have you had for: Noisy breathing? (Never=1,...,Don't know=6)
+
+...
+
+Question 10: (Never=1,...,Don't know=6)
+
 ## Demographics
 
 Question 1: Please Tell Us Your Gender (Male/Female/Prefer not to answer)
