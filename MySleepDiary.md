@@ -6,11 +6,11 @@ Question 1: On a scale from 1-9 please indicate how sleepy you are feeling (Very
 
 Question 2: How would you rate the quality of your sleep? (Very poor=1,...,Very good=5)
 
-_Question 3: What did you do in the hour before going to bed? (Reading=1,...,I prefer not to say=6)_
+Question 3: What did you do in the hour before going to bed? (Reading=1,Internet=2,TV=3,Listening to music=4,Other=9,I prefer not to say=10)
 
 Question 4: What time did you go to bed? (Answer: ____)
 
-_Question 5: When you got into bed, what did you do to try to sleep? (Reading=1,...,I prefer not to say=6)_
+_Question 5: When you got into bed, what did you do to try to sleep? (Reading=1,Internet=2,TV=3,Listening to music=4,Other=9,I prefer not to say=10)
 
 Question 6: How long did it take for you to fall asleep? (Answer:___)
 
