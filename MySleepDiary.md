@@ -18,7 +18,7 @@ Question 6: How long did it take for you to fall asleep? (Answer:___)
 _skipped question_
 ***
 
-Question 8a: If you had difficulty falling asleep, tap the box to specify why (Pain=,...,Other=)
+Question 8a: If you had difficulty falling asleep, tap the box to specify why (Pain=1,...,Other=go to 8b)
 
 Question 8b: Please specify (Answer: ____)
 
@@ -26,15 +26,15 @@ Question 9: What time did you wake up? (Answer: ____)
 
 Question 10: How long did it take for you to get out of bed in the morning? (Answer:____)
 
-Question 11a: Did you have frequent awakenings during the night that made it difficult to go back to sleep? (Yes=,No=)
+Question 11a: Did you have frequent awakenings during the night that made it difficult to go back to sleep? (Yes=1,No=2)
 
 Question 11b: Please specify (Answer: ____)
 
-Question 12a: Did you take any medications before sleeping? (Yes=,No=)
+Question 12a: Did you take any medications before sleeping? (Yes=1,No=2)
 
 Question 12b: Please specify (Answer: ____)
 
-Question 13a: Is there anything else you would like to tell us that could have affected your sleep? (Yes=,No=)
+Question 13a: Is there anything else you would like to tell us that could have affected your sleep? (Yes=1,No=2)
 
 Question 13b: Please specify (Answer: ____)
 
