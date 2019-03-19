@@ -8,10 +8,7 @@ Question 1: Do you sleep on your own? (yes=1,no=2)
 _skipped question_
 ***
 
-Question 3a: Where do you sleep? (Bed=1,Other=go to question 3b)
-
-Question 3b: (if other was selected) Okay please specify (Answer: ____)
-
+Question 3: Where do you sleep? (Bed=1,Other=____)
 ***
 _skipped questions_
 ***
